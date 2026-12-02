@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc533c98c7d42f74ab1a3ff36ce8761e, type: 3}
+  m_Name: Statua_Druga
+  m_EditorClassIdentifier: StatuaNagrod.Runtime::StatuaNagrod.StatueDefinition
+  id: statue_druga
+  displayName: 
+  portrait: {fileID: 0}
+  windowBackground: {fileID: 0}
+  currency: {fileID: 0}
+  tokenCostPerPull: 1
+  multiPullCount: 10
+  basePool: {fileID: 11400000, guid: cfb51d6e2b95da7498612b75856eacd6, type: 2}
+  seasonPools:
+  - seasonId: A
+    pool: {fileID: 0}
+  - seasonId: B
+    pool: {fileID: 0}
+  - seasonId: C
+    pool: {fileID: 0}
+  - seasonId: D
+    pool: {fileID: 0}
+  banners:
+  - {fileID: 11400000, guid: 02b7d6c4e24eaf14892d4920b28f2564, type: 2}
+  guarantee:
+    enabled: 1
+    threshold: 10
+    minRarity: 0
+    softEnabled: 0
+    softStart: 10
+    softStepPercent: 5
+  rateUp:
+    enabled: 0
+    levelName: 
+    maxLevel: 10
+    rules: []
+  acceptAllMaterials: 1
+  acceptedMaterials:
+  - {fileID: 11400000, guid: 2a6143a7575ff9e498d3a7a1d261eae8, type: 2}
+  - {fileID: 11400000, guid: a371e8be8921ca24286d233b078168aa, type: 2}
+  - {fileID: 11400000, guid: 327dc58a4721ddf4ebc323080ead9af8, type: 2}
+  - {fileID: 11400000, guid: 90d240f9602daba4099c17701f3a6cd4, type: 2}
+  manualCombinations: []
+  maxMaterials: 5
+  maxPieces: 10
+  drawsPerMaterial: 1

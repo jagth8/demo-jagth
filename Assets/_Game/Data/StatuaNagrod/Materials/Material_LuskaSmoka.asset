@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42efa7882a0d44c4c92e9f2cfbd79779, type: 3}
+  m_Name: Material_LuskaSmoka
+  m_EditorClassIdentifier: StatuaNagrod.Runtime::StatuaNagrod.MaterialDefinition
+  id: material_luska_smoka
+  displayName: "\u0141uska Smoka"
+  monsterName: Smok
+  icon: {fileID: 0}
+  drops:
+  - reward: {fileID: 11400000, guid: 5db2019316077f54dbab961e6af7d2a2, type: 2}
+    amount: 1
+    strength: 3000
+    mixOnly: 0
+    onlyWith: []
+  - reward: {fileID: 11400000, guid: e494d0e9dbc3b8d4cbcaf2927a591db9, type: 2}
+    amount: 100
+    strength: 7000
+    mixOnly: 0
+    onlyWith: []

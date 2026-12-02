@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2df7728af309b54c9f873c04e74806a, type: 3}
+  m_Name: Pula_Baner_test
+  m_EditorClassIdentifier: StatuaNagrod.Runtime::StatuaNagrod.RewardPool
+  displayName: 'Pula banera: test'
+  icon: {fileID: 0}
+  entries:
+  - reward: {fileID: 11400000, guid: e494d0e9dbc3b8d4cbcaf2927a591db9, type: 2}
+    amount: 5
+    weight: 90
+    customGuaranteeWeight: 1
+    guaranteeWeight: 4280
+  - reward: {fileID: 11400000, guid: 7055b2ca591c7704fb2126f3f26d3dae, type: 2}
+    amount: 1
+    weight: 25
+    customGuaranteeWeight: 1
+    guaranteeWeight: 28
+  - reward: {fileID: 11400000, guid: fd83bbe0b70c1dc4d8e402324752cb6b, type: 2}
+    amount: 1
+    weight: 5
+    customGuaranteeWeight: 1
+    guaranteeWeight: 5180
+  - reward: {fileID: 11400000, guid: 12f360a9edf456a4c86660473d8eac51, type: 2}
+    amount: 1
+    weight: 3
+    customGuaranteeWeight: 1
+    guaranteeWeight: 3590
+  - reward: {fileID: 11400000, guid: cc2e429595230ee428a5c38a972ef727, type: 2}
+    amount: 1
+    weight: 10
+    customGuaranteeWeight: 1
+    guaranteeWeight: 0
+  - reward: {fileID: 11400000, guid: 37706811fec40aa4b9356127385ee794, type: 2}
+    amount: 1
+    weight: 1
+    customGuaranteeWeight: 0
+    guaranteeWeight: 0
+  - reward: {fileID: 11400000, guid: f09595e734d6f2c4187f606e4a0f3fa8, type: 2}
+    amount: 1
+    weight: 1
+    customGuaranteeWeight: 0
+    guaranteeWeight: 0
+  - reward: {fileID: 11400000, guid: b608dc0b76fa16c41b26e7365e44fc49, type: 2}
+    amount: 1
+    weight: 1
+    customGuaranteeWeight: 0
+    guaranteeWeight: 0

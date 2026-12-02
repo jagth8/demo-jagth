@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef66fe3186b6f6246b93e27efbc1d8b8, type: 3}
+  m_Name: Katalog_Por
+  m_EditorClassIdentifier: StatuaNagrod.Runtime::StatuaNagrod.SeasonCatalog
+  seasons:
+  - {fileID: 11400000, guid: 0121627d126e5b04a82abeb1004316be, type: 2}

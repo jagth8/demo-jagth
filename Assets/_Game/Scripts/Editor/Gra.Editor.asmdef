@@ -1,0 +1,20 @@
+{
+    "name": "Gra.Editor",
+    "rootNamespace": "Gra.EditorTools",
+    "references": [
+        "Gra.Runtime",
+        "StatuaNagrod.Runtime",
+        "StatuaNagrod.Gameplay"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
